@@ -1,0 +1,91 @@
+<!--
+  Name: Daniel Chucos
+  Date: November 28, 2026
+  Description: Contact page with a validated feedback form and direct mailto link.
+-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Retro Animation Vault | Contact</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="page-wrapper">
+    <header class="site-header">
+      <h1>The Retro Animation Vault</h1>
+      <p class="site-tagline">Feedback &amp; Series Suggestions</p>
+    </header>
+
+    <nav class="main-nav" aria-label="Main Navigation">
+      <a href="index.html">Home</a>
+      <a href="series.html">Series</a>
+      <a href="kim-possible.html">Kim Possible</a>
+      <a href="teen-titans.html">Teen Titans</a>
+      <a href="danny-phantom.html">Danny Phantom</a>
+      <a href="avatar.html">Avatar</a>
+      <a href="sci-fi.html">Sci-Fi</a>
+      <a href="retro-gaming.html">Retro Gaming</a>
+      <a href="media-vault.html">Media</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    
+    <div class="page-body">
+      <aside class="sidebar-box">
+        <h2>Direct Email</h2>
+        <p>Reach out anytime via <a class="inline-link" href="mailto:dchuc001@fiu.edu">dchuc001@fiu.edu</a>.</p>
+        <ul>
+          <li><a class="inline-link" href="index.html">Back to Home</a></li>
+          <li><a class="inline-link" href="series.html">Series Guide</a></li>
+        </ul>
+      </aside>
+
+      <main class="main-content">
+        <p class="breadcrumb"><a href="index.html">Home</a> &gt; Contact</p>
+        <h2>Contact &amp; Suggestions</h2>
+        <p>Send a show recommendation or site note using the form below, or email <a class="inline-link" href="mailto:dchuc001@fiu.edu">dchuc001@fiu.edu</a> directly.</p>
+
+        <form class="contact-form" action="index.html" method="get">
+          <div class="form-group">
+            <label for="full-name">Name:</label>
+            <input type="text" id="full-name" name="full-name" required autofocus>
+          </div>
+
+          <div class="form-group">
+            <label for="email-addr">Email:</label>
+            <input type="email" id="email-addr" name="email-addr" required>
+          </div>
+
+          <div class="form-group">
+            <label for="zip-code">ZIP Code (optional, 5 digits):</label>
+            <input type="text" id="zip-code" name="zip-code" pattern="[0-9]{5}" placeholder="33199" title="Enter a 5-digit ZIP code, such as 33199">
+          </div>
+
+          <div class="form-group">
+            <label for="topic">Topic:</label>
+            <select id="topic" name="topic">
+              <option value="cartoons">Animated Series</option>
+              <option value="scifi">Sci-Fi Classics</option>
+              <option value="gaming">Retro Gaming</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="comments">Message:</label>
+            <textarea id="comments" name="comments" rows="4" required></textarea>
+          </div>
+
+          <button type="submit" class="action-btn">Send Message</button>
+        </form>
+      </main>
+    </div>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 The Retro Animation Vault | <a class="inline-link" href="index.html">Back to Home</a></p>
+    </footer>
+  </div>
+</body>
+</html>
